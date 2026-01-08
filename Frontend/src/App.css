@@ -1,0 +1,59 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container{
+   background-color: whitesmoke;
+   padding:20px;
+   margin:10px;
+   width:250px;
+   border-radius: 7px;
+    box-shadow: 2px 2px 8px gray;
+
+}
+h2{
+  color:black;
+}
+.form-container{
+  padding: 20px;
+  margin-left: 5px;
+  display:flex;
+  flex-direction: column;
+  width: 190px;
+ 
+}
+.form-container input{
+  padding:7px;
+  margin: 5px;
+}
+.form-container label{
+  color:black;
+}
+button{
+  margin:10px;
+}
+
+.form-container input,textarea{
+  outline: none;
+  border-radius:4px;
+}
+
+.Table{
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+.Table th,tr{
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  color:black;
+}
+
+.Table th{
+   background-color: #4CAF50;
+  color: white;
+}
